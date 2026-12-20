@@ -1,0 +1,21 @@
+providers/weaviate/tests/unit/weaviate/operators/test_weaviate.py
+  s_626021cbc7dd9d::t_b8af26a4aa922e 19,26-28,229,253,258,260-261,271,281,288,290-293,295-296,305
+providers/weaviate/tests/unit/weaviate/hooks/test_weaviate.py
+  s_626021cbc7dd9d::t_9597aae7963555 1158,1160-1163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1e908aa86805cb95d5de6720da9c78f09c5f0405",
+  "prompts": {},
+  "sessions": {
+    "s_626021cbc7dd9d": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "3c25bc38-250a-423f-86f3-78eb4d2ffd4a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Surya Kotikalapudi <44856649+suryakvk@users.noreply.github.com>"
+    }
+  }
+}
